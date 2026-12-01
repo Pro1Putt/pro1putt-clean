@@ -2004,5 +2004,22 @@
     "par": null,
     "stroke_index": null,
     "length_m": null
+  },
+  {
+    "registration_id": "d60e4bda-ed82-46d9-b838-0ad792b225d6",
+    "tournament_id": "9f5ed587-7828-4665-a1ee-8f75a7983b80",
+    "first_name": "Ole Mathis",
+    "last_name": "Wolber",
+    "gender": "Boys",
+    "course_setup_id": null,
+    "setup_course_name": null,
+    "setup_tee_name": null,
+    "setup_slope": null,
+    "setup_course_rating": null,
+    "setup_par_total": null,
+    "hole_number": null,
+    "par": null,
+    "stroke_index": null,
+    "length_m": null
   }
 ]
