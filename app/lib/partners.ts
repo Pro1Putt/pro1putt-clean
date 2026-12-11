@@ -20,7 +20,7 @@ export const partners: Partner[] = [
   {
     key: "callaway",
     name: "FCG Callaway World Championship",
-    logoSrc: "",
+    logoSrc: "/partners/callaway.png",
     href: "https://fcgworldchampionship.com",
     variant: "default",
   },
